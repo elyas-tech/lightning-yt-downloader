@@ -1,0 +1,6 @@
+{
+  "version": "1.1.0",
+  "installer_url": "https://github.com/elyas-tech/lightning-yt-downloader/releases/download/v1.1.0/LighteningYTDownloaderSetup.exe",
+  "notes": "إصدار 1.1.0: تحسين الوصول إلى زر إلغاء التنزيل وإظهار اسم المطور.",
+  "sha256": "C13D6D7BE830ED0A3F0EF043378DC133B3277BA092F1DA2534FA942DC1DA1DEB"
+}
